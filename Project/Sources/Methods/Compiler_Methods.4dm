@@ -1,0 +1,12 @@
+//%attributes = {"invisible":true}
+C_POINTER:C301(UserMode_Forms; $1)
+C_TEXT:C284(UserMode_ConvertFieldToText; $0)
+C_POINTER:C301(UserMode_ConvertFieldToText; $1)
+C_BOOLEAN:C305(UserMode_ConvertFieldToText; $2)
+C_TEXT:C284(UserMode_Access; $1)
+C_POINTER:C301(UserMode_Access; $2)
+C_LONGINT:C283(UserMode_ListboxEvent; $1)
+C_LONGINT:C283(UserMode_Show; $1)
+C_BOOLEAN:C305(UserMode_Show; $2)
+C_BOOLEAN:C305(UserMode_IsFormExisting; $0)
+C_TEXT:C284(UserMode_IsFormExisting; $1)

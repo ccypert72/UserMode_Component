@@ -1,0 +1,87 @@
+{
+	"version": 2102,
+	"dependencies": {
+		"4D AIKit": {
+			"github": "4d/4D-AIKit",
+			"version": "4D:21",
+			"path": "Macintosh HD:Users:ccypert:Library:Caches:4D:Dependencies:.github:4d:4D-AIKit:21.8:",
+			"tag": "21.8",
+			"htmlURL": "https://github.com/4d/4D-AIKit/releases/tag/21.8",
+			"archiveURL": "https://github.com/4d/4D-AIKit/releases/download/21.8/4D-AIKit.zip",
+			"loaded": true,
+			"found": true
+		},
+		"4D NetKit": {
+			"github": "4d/4D-NetKit",
+			"version": "4D:21",
+			"path": "Macintosh HD:Users:ccypert:Library:Caches:4D:Dependencies:.github:4d:4D-NetKit:21.6:",
+			"tag": "21.6",
+			"htmlURL": "https://github.com/4d/4D-NetKit/releases/tag/21.6",
+			"archiveURL": "https://github.com/4d/4D-NetKit/releases/download/21.6/4D-NetKit.zip",
+			"loaded": true,
+			"found": true
+		},
+		"4D Progress": {
+			"github": "4d/4D-Progress",
+			"version": "4D:21",
+			"path": "Macintosh HD:Users:ccypert:Library:Caches:4D:Dependencies:.github:4d:4D-Progress:21.5:",
+			"tag": "21.5",
+			"htmlURL": "https://github.com/4d/4D-Progress/releases/tag/21.5",
+			"archiveURL": "https://github.com/4d/4D-Progress/releases/download/21.5/4D-Progress.zip",
+			"loaded": true,
+			"found": true
+		},
+		"4D SVG": {
+			"github": "4d/4D-SVG",
+			"version": "4D:21",
+			"path": "Macintosh HD:Users:ccypert:Library:Caches:4D:Dependencies:.github:4d:4D-SVG:21.10:",
+			"tag": "21.10",
+			"htmlURL": "https://github.com/4d/4D-SVG/releases/tag/21.10",
+			"archiveURL": "https://github.com/4d/4D-SVG/releases/download/21.10/4D-SVG.zip",
+			"loaded": true,
+			"found": true
+		},
+		"4D ViewPro": {
+			"github": "4d/4D-ViewPro",
+			"version": "4D:21",
+			"path": "Macintosh HD:Users:ccypert:Library:Caches:4D:Dependencies:.github:4d:4D-ViewPro:21.7:",
+			"tag": "21.7",
+			"htmlURL": "https://github.com/4d/4D-ViewPro/releases/tag/21.7",
+			"archiveURL": "https://github.com/4d/4D-ViewPro/releases/download/21.7/4D-ViewPro.zip",
+			"loaded": true,
+			"found": true
+		},
+		"4D Widgets": {
+			"github": "4d/4D-Widgets",
+			"version": "4D:21",
+			"path": "Macintosh HD:Users:ccypert:Library:Caches:4D:Dependencies:.github:4d:4D-Widgets:21.5:",
+			"tag": "21.5",
+			"dependencies": {
+				"4D SVG": {
+					"github": "4d/4D-SVG",
+					"version": "4d"
+				}
+			},
+			"htmlURL": "https://github.com/4d/4D-Widgets/releases/tag/21.5",
+			"archiveURL": "https://github.com/4d/4D-Widgets/releases/download/21.5/4D-Widgets.zip",
+			"loaded": true,
+			"found": true
+		},
+		"4D WritePro Interface": {
+			"github": "4d/4D-WritePro-Interface",
+			"version": "4D:21",
+			"path": "Macintosh HD:Users:ccypert:Library:Caches:4D:Dependencies:.github:4d:4D-WritePro-Interface:21.2:",
+			"tag": "21.2",
+			"dependencies": {
+				"4D AIKit": {
+					"github": "4d/4D-AIKit",
+					"version": "4d"
+				}
+			},
+			"htmlURL": "https://github.com/4d/4D-WritePro-Interface/releases/tag/21.2",
+			"archiveURL": "https://github.com/4d/4D-WritePro-Interface/releases/download/21.2/4D-WritePro-Interface.zip",
+			"loaded": true,
+			"found": true
+		}
+	}
+}

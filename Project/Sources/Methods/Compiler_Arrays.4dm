@@ -1,0 +1,12 @@
+//%attributes = {"invisible":true}
+ARRAY BOOLEAN:C223(ar_UserMode_Delete; 0)
+ARRAY BOOLEAN:C223(ar_UserMode_Execute; 0)
+ARRAY BOOLEAN:C223(ar_UserMode_Export; 0)
+ARRAY TEXT:C222(ar_UserMode_Forms; 0)
+ARRAY BOOLEAN:C223(ar_UserMode_Import; 0)
+ARRAY BOOLEAN:C223(ar_UserMode_Modify; 0)
+ARRAY BOOLEAN:C223(ar_UserMode_New; 0)
+ARRAY BOOLEAN:C223(ar_UserMode_Report; 0)
+ARRAY BOOLEAN:C223(ar_UserMode_Show; 0)
+ARRAY TEXT:C222(ar_UserMode_TableNames; 0)
+ARRAY POINTER:C280(ar_UserMode_TablePtrs; 0)
